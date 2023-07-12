@@ -8,6 +8,7 @@ pub mod map;
 pub mod peering;
 pub mod query;
 pub mod report;
+pub mod stats;
 pub mod verbosity;
 pub mod wrapper;
 

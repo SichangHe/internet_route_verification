@@ -6,7 +6,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
-## [0.5.1](https://github.com/SichangHe/internet_route_verification/compare/route_verification-v0.5.0...route_verification-v0.5.1) - 2024-05-14
+## [0.6.0](https://github.com/SichangHe/internet_route_verification/compare/route_verification-v0.5.0...route_verification-v0.6.0) - 2024-05-14
 
 ### Other
 - filter percentages [#159](https://github.com/SichangHe/internet_route_verification/pull/159)
